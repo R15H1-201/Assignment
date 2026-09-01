@@ -42,8 +42,6 @@ Java-OOP-Worksheet/
 └── README.md
 ```
 
-> Keep the Java filenames consistent with their public class names when uploading them to GitHub.
-
 ---
 
 # 🧠 Questions and Answers
